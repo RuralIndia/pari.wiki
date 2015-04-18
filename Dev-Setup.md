@@ -1,9 +1,8 @@
 ## Dev Setup
 
-Clone the repo.
-
-Init the Tiny MCE submodule:
-
+1. Use Linux for your OS. This choice means all developers have the same environment. Use of Windows is discouraged.
+1. Clone the repo.</li>
+1. Init the Tiny MCE submodule:
 ```bash
 git submodule update --init
 ```
