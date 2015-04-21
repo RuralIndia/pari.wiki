@@ -1,11 +1,12 @@
 ## Dev Setup
 
 1. Use Linux for your OS. This choice means all developers have the same environment. Use of Windows is discouraged.
-1. Clone the repo.</li>
+1. Clone the repo.
+
+    `git clone https://github.com/RuralIndia/pari.wiki.git pari`
 1. Init the Tiny MCE submodule:
-```bash
-git submodule update --init
-```
+
+    `git submodule update --init`
 
 ### Python and packages management
 
@@ -19,18 +20,14 @@ pyenv virtualenv pari
 
 ### Install the dependencies
 
-We need LESS compiler to be in PATH to get LESS files compiled into CSS.
-If you don't have `node.js` and `npm` installed already then do,
+1. If you don't have `node.js` and `npm` installed already then do,
 
-```bash
-brew install node
-curl https://npmjs.org/install.sh | sh
-```
-and then,
-
-```bash
-npm install -g less
-```
+    ```bash
+    brew install node
+    curl https://npmjs.org/install.sh | sh
+    ```
+1. Install LESS compiler to get LESS files compiled into CSS.
+    `npm install -g less`
 
 Also we need libjpeg and freetype for image processing
 ```bash
