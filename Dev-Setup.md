@@ -26,20 +26,31 @@ pyenv virtualenv pari
     brew install node
     curl https://npmjs.org/install.sh | sh
     ```
+    Ubuntu:
+    ```bash
+    sudo apt-get install node
+    sudo apt-get install npm
+    ```
 1. Install LESS compiler to get LESS files compiled into CSS.
+
     `npm install -g less`
 
-Also we need libjpeg and freetype for image processing
-```bash
-brew install libjpeg
-brew install freetype
-```
+1. we need libjpeg and freetype for image processing
+    
+    ```bash
+    brew install libjpeg
+    brew install freetype
+    ```
+    Ubuntu:
+    ```bash
+    sudo apt-get install libjpeg62
+    ```
 
-CD into the repo and install the python dependencies(make sure you are on the 'pari' virtual-env)
+1. CD into the repo and install the python dependencies(make sure you are on the 'pari' virtual-env)
 
-```bash
-pip install -r requirements/dev.txt
-```
+    ```bash
+    pip install -r requirements/dev.txt
+    ```
 **Note:**Use [autoenv](https://github.com/kennethreitz/autoenv) to simplify environment management. The checked-in `.env` file will install sets the `DJANGO_SETTINGS_MODULE` environment variable to `pari.settings.dev` for local development.
 
 ### Setup the database
